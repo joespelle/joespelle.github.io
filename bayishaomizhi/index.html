@@ -1,0 +1,818 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蜜汁官网_蜜汁品牌官方网站_蜜汁产品与理念</title>
+<meta name="description" content="蜜汁官网为蜜汁品牌官方网站，介绍蜜汁理念、蜜汁产品系列、蜜汁生活场景与品牌资讯，附蜜汁工艺解析、品鉴指南与常见问题。">
+<meta name="keywords" content="蜜汁官网,蜜汁品牌,蜜汁产品,蜜汁理念">
+<link rel="canonical" href="https://www.mizhi-official.example/">
+<meta property="og:title" content="蜜汁官网_蜜汁品牌官方网站">
+<meta property="og:description" content="蜜汁官网：蜜汁品牌官方入口，了解蜜汁工艺、蜜汁产品矩阵与蜜汁生活方式。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "蜜汁",
+  "alternateName": "蜜汁官网",
+  "url": "https://www.mizhi-official.example/",
+  "description": "蜜汁品牌官方网站，提供蜜汁产品、蜜汁工艺与蜜汁生活方式的完整信息。",
+  "foundingDate": "2016",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "杭州",
+    "streetAddress": "西湖区蜜源路18号"
+  },
+  "sameAs": ["https://weibo.com/mizhi", "https://www.dianping.com/mizhi"]
+}
+</script>
+<style>
+:root{
+  --brand:#D4772A;
+  --brand-deep:#9C4E12;
+  --brand-soft:#FBEEDD;
+  --accent:#2E7D6B;
+  --ink:#23201C;
+  --ink-2:#4A443C;
+  --ink-3:#6F6659;
+  --line:#E6DCCE;
+  --bg:#FFFCF6;
+  --card:#FFFFFF;
+  --shadow:0 10px 30px rgba(80,50,20,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+h1,h2,h3,h4{margin:0 0 .6em;line-height:1.35;font-weight:700}
+h2{font-size:clamp(1.5rem,2.6vw,2.1rem)}
+h3{font-size:clamp(1.1rem,1.6vw,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ===== 顶部提示条 ===== */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+  color:#fff;font-size:.9rem;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;padding:.55rem 0}
+.topbar a{opacity:.92}
+.topbar a:hover{opacity:1;text-decoration:underline}
+
+/* ===== 导航 ===== */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,252,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.3rem;letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;
+  background:radial-gradient(circle at 30% 30%,#F5A84E,#C9660F 70%);
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;box-shadow:0 6px 16px rgba(190,100,20,.35);
+}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-3);letter-spacing:2px}
+.nav-links{display:flex;align-items:center;gap:.2rem}
+.nav-links a{
+  padding:.5rem .78rem;border-radius:10px;color:var(--ink-2);font-size:.96rem;
+  transition:background .25s,color .25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none}
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;place-items:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);margin:3px 0;transition:.3s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 460px at 88% -10%,rgba(212,119,42,.24),transparent 60%),
+    radial-gradient(700px 400px at 8% 110%,rgba(46,125,107,.16),transparent 62%),
+    var(--bg);
+  padding:clamp(2.4rem,6vw,5rem) 0 clamp(2rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .9rem;font-size:.84rem;color:var(--brand-deep);font-weight:600;
+  box-shadow:0 4px 14px rgba(150,100,50,.08);
+}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:block}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3.1rem);
+  letter-spacing:-.5px;margin:.85rem 0 .7rem;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(180deg,transparent 62%,rgba(212,119,42,.34) 62%);
+  color:var(--brand-deep);
+}
+.hero p.lead{font-size:clamp(1rem,1.35vw,1.12rem);color:var(--ink-2);max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.98rem;
+  transition:transform .22s,box-shadow .22s,background .22s,color .22s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;box-shadow:0 12px 26px rgba(180,95,20,.32)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 16px 32px rgba(180,95,20,.4)}
+.btn-ghost{background:#fff;border:1.5px solid var(--brand);color:var(--brand-deep)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-3px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-deep)}
+.hero-stats div span{font-size:.84rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:24px;box-shadow:var(--shadow);}
+.hero-badge{
+  position:absolute;right:-8px;bottom:-18px;background:#fff;border:1px solid var(--line);
+  border-radius:16px;padding:.75rem 1rem;box-shadow:var(--shadow);font-size:.85rem;max-width:230px;
+}
+.hero-badge strong{display:block;color:var(--accent);font-size:1rem}
+
+/* ===== 通用 Section ===== */
+section{padding:clamp(2.6rem,5.5vw,4.6rem) 0}
+.sec-head{max-width:46em;margin-bottom:2rem}
+.sec-head .kicker{
+  color:var(--accent);font-weight:700;font-size:.86rem;letter-spacing:3px;text-transform:uppercase;
+  display:block;margin-bottom:.5rem;
+}
+.sec-head p{color:var(--ink-3)}
+.alt{background:linear-gradient(180deg,#FFF8EE,#FFFCF6)}
+
+/* ===== 理念 三栏 ===== */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.pillar{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.4rem;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.pillar:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#E4C79A}
+.pillar .num{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;margin-bottom:.9rem;
+}
+.pillar h3{margin-bottom:.4rem}
+.pillar p{color:var(--ink-2);font-size:.95rem;margin:0}
+
+/* ===== 产品 / 筛选 ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center}
+.chip{
+  padding:.45rem 1.05rem;border-radius:999px;border:1.5px solid var(--line);background:#fff;
+  font-size:.9rem;color:var(--ink-2);transition:.22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(180,95,20,.28)}
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s;
+}
+.card:hover{transform:translateY(-7px);box-shadow:var(--shadow)}
+.card figure{margin:0;overflow:hidden;aspect-ratio:16/11;background:#F3E7D6}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.tagline{font-size:.76rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+.card h3{font-size:1.05rem;margin:0}
+.card p{font-size:.92rem;color:var(--ink-2);margin:0}
+.card-foot{
+  margin-top:auto;padding-top:.85rem;display:flex;align-items:center;justify-content:space-between;
+  border-top:1px dashed var(--line);
+}
+.price{color:var(--brand-deep);font-weight:800}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.86rem;color:var(--ink-3);
+  padding:.3rem .7rem;border-radius:999px;border:1px solid var(--line);transition:.22s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.like-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ===== 工艺 图文 ===== */
+.craft{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.craft img{border-radius:22px;box-shadow:var(--shadow)}
+.craft-list{counter-reset:step;display:grid;gap:.9rem}
+.craft-list li{
+  counter-increment:step;position:relative;padding:.2rem 0 .2rem 3.1rem;
+  font-size:.95rem;color:var(--ink-2);
+}
+.craft-list li::before{
+  content:counter(step);position:absolute;left:0;top:0;
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;
+  display:grid;place-items:center;font-size:.85rem;
+}
+.craft-list li b{display:block;color:var(--ink);font-size:1rem}
+
+/* ===== 品鉴与场景 ===== */
+.scenes{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.scene{
+  border-radius:var(--radius);overflow:hidden;position:relative;background:#000;
+  transition:transform .3s,box-shadow .3s;
+}
+.scene:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.scene img{aspect-ratio:3/4;object-fit:cover;opacity:.86;transition:opacity .3s,transform .5s}
+.scene:hover img{opacity:1;transform:scale(1.05)}
+.scene-cap{
+  position:absolute;left:0;right:0;bottom:0;padding:1.1rem .95rem .9rem;
+  background:linear-gradient(transparent,rgba(20,14,8,.86));
+  color:#fff;
+}
+.scene-cap strong{display:block;font-size:1rem}
+.scene-cap span{font-size:.82rem;opacity:.85}
+
+/* ===== 资讯问答 ===== */
+.news-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:.28s}
+.news:hover{border-color:#E4C79A;box-shadow:var(--shadow);transform:translateY(-5px)}
+.news time{font-size:.8rem;color:var(--brand-deep);font-weight:700}
+.news h3{font-size:1.05rem;margin:.5rem 0 .4rem}
+.news p{font-size:.92rem;color:var(--ink-2);margin:0}
+.news .read{
+  display:inline-block;margin-top:.9rem;font-size:.86rem;color:var(--accent);font-weight:700;
+  border-bottom:1px solid transparent;transition:.2s;
+}
+.news .read:hover{border-color:var(--accent)}
+
+/* FAQ */
+.faq{margin-top:2rem;display:grid;gap:.7rem}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.15rem;text-align:left;font-weight:700;font-size:.98rem;
+}
+.faq-q:hover{background:#FFFBF3}
+.faq-q .chev{transition:transform .28s;color:var(--brand-deep);font-size:1.15rem}
+.faq-item.open .faq-q .chev{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .34s ease,padding .34s;}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.15rem 1.1rem}
+.faq-a p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* ===== 订阅 & 页脚 ===== */
+.cta-band{
+  background:linear-gradient(135deg,#9C4E12,#D4772A 60%,#E8A455);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 22px 48px rgba(160,90,30,.28);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.9);margin-bottom:0}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap;background:rgba(255,255,255,.16);padding:.5rem;border-radius:999px}
+.subscribe input{
+  flex:1;min-width:150px;border:none;background:transparent;color:#fff;
+  padding:.6rem 1rem;font-size:.95rem;outline:none;
+}
+.subscribe input::placeholder{color:rgba(255,255,255,.75)}
+.subscribe button{
+  background:#fff;color:var(--brand-deep);font-weight:800;padding:.65rem 1.4rem;border-radius:999px;
+  transition:.22s;
+}
+.subscribe button:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.18)}
+.sub-msg{font-size:.86rem;margin-top:.6rem;min-height:1.2em}
+
+footer.site{background:#2A231B;color:#D9CFC1;padding:3rem 0 1.6rem;margin-top:3rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h4{color:#fff;font-size:1rem;margin-bottom:.9rem}
+footer.site p,footer.site li{font-size:.9rem;color:#B9AE9E}
+footer.site li{margin-bottom:.5rem}
+footer.site a{transition:.2s}
+footer.site a:hover{color:#F5C98B}
+.foot-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.84rem;color:#8E8474;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;
+}
+
+/* ===== 回到顶部 / Toast ===== */
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:48px;height:48px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(170,90,20,.4);opacity:0;pointer-events:none;
+  transform:translateY(12px);transition:.3s;z-index:70;font-size:1.1rem;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+#toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+  background:#2A231B;color:#fff;padding:.72rem 1.25rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .pillars{grid-template-columns:1fr 1fr}
+  .scenes{grid-template-columns:1fr 1fr}
+  .craft{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:grid}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    background:#FFFCF6;border-bottom:1px solid var(--line);
+    padding:.6rem .9rem 1rem;
+    max-height:0;overflow:hidden;opacity:0;pointer-events:none;
+    transition:max-height .34s ease,opacity .28s,padding .28s;
+    box-shadow:0 18px 30px rgba(80,50,20,.1);
+  }
+  .nav-links.open{max-height:420px;opacity:1;pointer-events:auto}
+  .nav-links a{padding:.72rem .8rem;border-radius:10px;font-size:1rem}
+  .pillars{grid-template-columns:1fr}
+  .scenes{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .hero-stats div strong{font-size:1.25rem}
+  .topbar .wrap{font-size:.82rem}
+}
+@media (max-width:480px){
+  .scenes{grid-template-columns:1fr}
+  .btn{padding:.7rem 1.2rem;font-size:.93rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>蜜汁官网官方直营 · 溯源到蜜源地 · 全国冷链发货</span>
+    <a href="#contact">联系蜜汁品牌顾问 →</a>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="蜜汁官网首页">
+      <span class="logo-mark" aria-hidden="true">蜜</span>
+      <span>蜜汁<small>MIZHI OFFICIAL</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#brand">品牌理念</a></li>
+        <li><a href="#products">蜜汁产品</a></li>
+        <li><a href="#craft">蜜汁工艺</a></li>
+        <li><a href="#scenes">蜜汁生活</a></li>
+        <li><a href="#news">蜜汁资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>蜜汁官网 · 官方正品频道</span>
+        <h1>把一勺<em>蜜汁</em>，还给生活本来的甜</h1>
+        <p class="lead">蜜汁官网是蜜汁品牌唯一的官方信息入口。从蜜源地选择、低温浓缩工艺到家庭餐桌的日常用法，我们把每一滴蜜汁的来处、去处和去处后的好味道，都摊开讲清楚。选蜜汁，看官网，够安心。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#products">查看蜜汁产品系列</a>
+          <a class="btn btn-ghost" href="#craft">了解蜜汁工艺</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>10年</strong><span>蜜汁品牌深耕年份</span></div>
+          <div><strong>6大</strong><span>合作蜜源基地</span></div>
+          <div><strong>42℃</strong><span>蜜汁恒温浓缩上限</span></div>
+          <div><strong>98.6%</strong><span>蜜汁复购满意度</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=900&q=80" alt="蜜汁官网展示的琥珀色蜜汁从木勺缓缓流下" fetchpriority="high" width="900" height="640">
+        <div class="hero-badge">
+          <strong>批次可查</strong>
+          每瓶蜜汁附溯源编号，可在蜜汁官网在线核验蜜源地与灌装日期。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 品牌理念 ===== -->
+  <section id="brand" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">BRAND PHILOSOPHY</span>
+        <h2>蜜汁的品牌理念：只做看得懂的蜜</h2>
+        <p>蜜汁创立于2016年，专注做一件事——让蜜汁这种朴素的甜味，重新回到干净、透明、可信的状态。我们相信，一个好的蜜汁品牌，不该靠华丽的包装说话，而应让原料、工艺和味道自己站得住。</p>
+      </div>
+      <div class="pillars">
+        <article class="pillar">
+          <div class="num">01</div>
+          <h3>蜜源透明</h3>
+          <p>蜜汁的每一批原料都来自固定合作的蜜源基地，花期、采蜜期、蜜源植物种类全部记录在案。蜜汁官网公开批次编号，扫码即见产地与时间，不做模糊的“精选原料”表述。</p>
+        </article>
+        <article class="pillar">
+          <div class="num">02</div>
+          <h3>工艺克制</h3>
+          <p>蜜汁坚持低温恒温浓缩，加热上限控制在42℃以内，尽量保留蜜汁自身的风味层次与活性成分。我们不追求极端的清澈度，也不用香精去修补味道，蜜汁原味是什么样，装进瓶子就是什么样。</p>
+        </article>
+        <article class="pillar">
+          <div class="num">03</div>
+          <h3>日常可用</h3>
+          <p>蜜汁不是节日礼盒里的摆设。从早上的温水蜜汁饮，到午后的蜜汁酸奶、晚上的蜜汁炖梨，蜜汁希望成为厨房里触手可得的一罐东西，价格合理、开封方便、用完不留遗憾。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 产品 ===== -->
+  <section id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">MIZHI PRODUCTS</span>
+        <h2>蜜汁产品矩阵：按场景挑，不按噱头挑</h2>
+        <p>蜜汁现有六个主要产品线，覆盖花果蜜汁、山野蜜汁、调制蜜汁与礼盒装。点击下方标签可快速筛选，蜜汁官网会即时显示符合条件的品类，帮你按用途而不是按广告词做选择。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="蜜汁产品分类筛选">
+        <button class="chip active" data-filter="all">全部蜜汁</button>
+        <button class="chip" data-filter="flower">花果蜜汁</button>
+        <button class="chip" data-filter="wild">山野蜜汁</button>
+        <button class="chip" data-filter="blend">调制蜜汁</button>
+        <button class="chip" data-filter="gift">蜜汁礼盒</button>
+      </div>
+
+      <div class="grid-cards" id="productGrid">
+        <article class="card" data-cat="flower">
+          <figure><img src="https://images.unsplash.com/photo-1587049352851-8d4e89133924?auto=format&fit=crop&w=700&q=80" alt="蜜汁官网花果蜜汁系列：琥珀色槐花蜜汁玻璃瓶" loading="lazy" width="700" height="480"></figure>
+          <div class="card-body">
+            <span class="tagline">花果蜜汁</span>
+            <h3>槐花蜜汁 · 清甜版</h3>
+            <p>花期集中、香气清扬，入口甜度收得住，适合早上冲温水或兑进柠檬水。蜜汁系列中接受度最高的一款。</p>
+            <div class="card-foot">
+              <span class="price">¥ 68 / 380g</span>
+              <button class="like-btn" data-like aria-pressed="false">♡ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="flower">
+          <figure><img src="https://images.unsplash.com/photo-1471943311424-646960669fbc?auto=format&fit=crop&w=700&q=80" alt="蜜汁官网花果蜜汁系列：荔枝花蜜汁开罐与木勺特写" loading="lazy" width="700" height="480"></figure>
+          <div class="card-body">
+            <span class="tagline">花果蜜汁</span>
+            <h3>荔枝花蜜汁 · 果香版</h3>
+            <p>带明显果香的蜜汁，甜感圆润，后段有一点花蜜的青草味。适合搭配酸奶、燕麦或直接当果酱替代品。</p>
+            <div class="card-foot">
+              <span class="price">¥ 78 / 380g</span>
+              <button class="like-btn" data-like aria-pressed="false">♡ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="wild">
+          <figure><img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&w=700&q=80" alt="蜜汁官网山野蜜汁系列：深色山野蜜汁在阳光下呈琥珀色" loading="lazy" width="700" height="480"></figure>
+          <div class="card-body">
+            <span class="tagline">山野蜜汁</span>
+            <h3>山野百花蜜汁 · 醇厚版</h3>
+            <p>来自山地混合花期的蜜汁，色泽更深、风味更厚，带一点木质与焦糖调，适合烘焙浸渍和秋冬热饮。</p>
+            <div class="card-foot">
+              <span class="price">¥ 88 / 400g</span>
+              <button class="like-btn" data-like aria-pressed="false">♡ <span>154</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="wild">
+          <figure><img src="https://images.unsplash.com/photo-1502741224143-90386d7f8c82?auto=format&fit=crop&w=700&q=80" alt="蜜汁官网山野蜜汁系列：岩木蜜汁搭配奶油与坚果" loading="lazy" width="700" height="480"></figure>
+          <div class="card-body">
+            <span class="tagline">山野蜜汁</span>
+            <h3>岩木蜜汁 · 深焙风味</h3>
+            <p>蜜汁中的“重口味”选项，焦糖与坚果香明显，搭配奶酪、黑咖啡或烤肉酱都很合拍，适合进阶用户。</p>
+            <div class="card-foot">
+              <span class="price">¥ 96 / 400g</span>
+              <button class="like-btn" data-like aria-pressed="false">♡ <span>73</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="blend">
+          <figure><img src="https://images.unsplash.com/photo-1519880907708-1f5a9bf9f7c1?auto=format&fit=crop&w=700&q=80" alt="蜜汁官网调制蜜汁：蜜汁气泡饮与柠檬片在玻璃杯中" loading="lazy" width="700" height="480"></figure>
+          <div class="card-body">
+            <span class="tagline">调制蜜汁</span>
+            <h3>蜜汁柠檬饮 · 即溶条装</h3>
+            <p>蜜汁与柠檬粉复配的即溶条，一条一杯，冷水可溶。蜜汁官网推荐放在办公室抽屉里，下午三点直接用。</p>
+            <div class="card-foot">
+              <span class="price">¥ 45 / 15条</span>
+              <button class="like-btn" data-like aria-pressed="false">♡ <span>188</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gift">
+          <figure><img src="https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&fit=crop&w=700&q=80" alt="蜜汁官网蜜汁礼盒：两罐蜜汁与木勺的节日礼盒包装" loading="lazy" width="700" height="480"></figure>
+          <div class="card-body">
+            <span class="tagline">蜜汁礼盒</span>
+            <h3>蜜汁四季礼盒 · 双罐装</h3>
+            <p>一清一厚两支蜜汁的组合，附蜜汁品鉴卡与用法手册。蜜汁官网礼盒提供京东/顺丰双渠道配送，可代写贺卡。</p>
+            <div class="card-foot">
+              <span class="price">¥ 168 / 双罐</span>
+              <button class="like-btn" data-like aria-pressed="false">♡ <span>211</span></button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-tip" id="emptyTip" hidden>当前分类下暂无蜜汁产品，请切换其他标签查看。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 工艺 ===== -->
+  <section id="craft" class="alt">
+    <div class="wrap craft">
+      <div>
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80" alt="蜜汁官网展示的蜜源地林间晨雾，蜜汁原料采集环境" loading="lazy" width="900" height="620">
+      </div>
+      <div>
+        <div class="sec-head" style="margin-bottom:1.4rem">
+          <span class="kicker">CRAFT &amp; TRACE</span>
+          <h2>蜜汁工艺：四步，把风味留在瓶里</h2>
+          <p>蜜汁官网公开从采蜜到灌装的完整流程。我们不做“神秘配方”，因为蜜汁的好味道，本来就该由简单的步骤和足够的耐心构成。</p>
+        </div>
+        <ol class="craft-list">
+          <li><b>花期定点采集</b>蜜汁与合作蜂场按花期提前排期，单次采集量有限，确保蜜汁浓度达标才入库。</li>
+          <li><b>低温过滤除杂</b>只用物理过滤去除蜂蜡与杂质，不做高温杀菌，避免蜜汁香气在加工中散失。</li>
+          <li><b>42℃恒温浓缩</b>蜜汁的浓缩环节全程控温，时间比高温法更长，但水分和风味保留得更完整。</li>
+          <li><b>批次编号灌装</b>每次灌装对应唯一批次编号，蜜汁官网可查验蜜源基地、采收月份与检测报告摘要。</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 生活场景 ===== -->
+  <section id="scenes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">MIZHI LIFESTYLE</span>
+        <h2>蜜汁生活：一罐蜜汁的四种日常</h2>
+        <p>蜜汁不挑场合，也挑场合。它可以是早晨的清醒剂，也可以是深夜的安慰。下面四个场景，是蜜汁官网用户分享最多的用法，也是我们最推荐的入门路径。</p>
+      </div>
+      <div class="scenes">
+        <figure class="scene">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80" alt="蜜汁官网生活场景：清晨用蜜汁冲调一杯温水饮" loading="lazy" width="600" height="800">
+          <figcaption class="scene-cap"><strong>清晨 · 温水蜜汁</strong><span>唤醒味觉，不用加糖</span></figcaption>
+        </figure>
+        <figure class="scene">
+          <img src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=600&q=80" alt="蜜汁官网生活场景：蜜汁淋在酸奶与水果早餐碗上" loading="lazy" width="600" height="800">
+          <figcaption class="scene-cap"><strong>早餐 · 蜜汁酸奶碗</strong><span>替代果酱，香气更干净</span></figcaption>
+        </figure>
+        <figure class="scene">
+          <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=600&q=80" alt="蜜汁官网生活场景：下午茶的蜜汁气泡饮与柠檬" loading="lazy" width="600" height="800">
+          <figcaption class="scene-cap"><strong>午后 · 蜜汁气泡饮</strong><span>冷水可溶，办公室友好</span></figcaption>
+        </figure>
+        <figure class="scene">
+          <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=600&q=80" alt="蜜汁官网生活场景：傍晚厨房里用蜜汁给烤蔬菜刷面" loading="lazy" width="600" height="800">
+          <figcaption class="scene-cap"><strong>晚餐 · 蜜汁烤蔬菜</strong><span>提鲜上色，甜咸平衡</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 资讯 ===== -->
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">MIZHI NEWS</span>
+        <h2>蜜汁资讯与品鉴笔记</h2>
+        <p>这里记录蜜汁官网发布的产地进展、工艺更新、用户品鉴与季节内容。资讯更新节奏为每月一到两篇，均由蜜汁品牌内容组实地整理。</p>
+      </div>
+      <div class="news-list">
+        <article class="news">
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>蜜汁2026冬季批次完成灌装，溯源编号已开放查询</h3>
+          <p>蜜汁2026冬季批次山野百花蜜汁与岩木蜜汁已完成分装，全部批次编号同步至蜜汁官网查询入口。部分批次因采收期降雨较为集中，色泽略深，风味更厚。</p>
+          <a class="read" href="#contact">在蜜汁官网核验批次 →</a>
+        </article>
+        <article class="news">
+          <time datetime="2026-10-19">2026年10月19日</time>
+          <h3>蜜汁品鉴笔记：为什么槐花蜜汁适合作为入门款</h3>
+          <p>槐花蜜汁香气清扬、甜度收得住，是蜜汁系列里复购最稳定的一款。本文从香气、甜感、回甘三个维度拆解它的风味结构，并给出三种家庭稀释比例建议。</p>
+          <a class="read" href="#products">查看槐花蜜汁产品 →</a>
+        </article>
+        <article class="news">
+          <time datetime="2026-09-06">2026年9月6日</time>
+          <h3>蜜汁工艺年中更新：过滤环节新增两道目视抽检</h3>
+          <p>蜜汁工艺组对低温过滤环节增设两道目视抽检标准，进一步降低批次间色差波动。该标准已写入蜜汁内部品控手册，并在蜜汁官网工艺说明中同步更新。</p>
+          <a class="read" href="#craft">了解蜜汁工艺流程 →</a>
+        </article>
+      </div>
+
+      <div class="faq" id="faq">
+        <h2 style="font-size:clamp(1.3rem,2.2vw,1.7rem);margin:2.4rem 0 .9rem">蜜汁常见问题</h2>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">蜜汁官网上的产品和电商平台是同一批货吗？<span class="chev">+</span></button>
+          <div class="faq-a"><p>是同一批货，蜜汁官网仅作为信息与溯源入口，所有商品的批次编号与材质标准与官方旗舰店保持一致。收到产品后可在蜜汁官网输入批次号核对蜜源与灌装日期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">蜜汁需要冷藏吗？结晶了怎么办？<span class="chev">+</span></button>
+          <div class="faq-a"><p>蜜汁在密封阴凉处常温避光保存即可，无需冷藏。结晶属于正常物理现象，蜜汁中的天然糖分在低温下析出，可将蜜汁瓶置于40℃左右温水中浸泡，自然恢复流动状态，不影响风味与食用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">蜜汁每天吃多少比较合适？<span class="chev">+</span></button>
+          <div class="faq-a"><p>蜜汁官网建议成年人每日控制在20克以内，约一汤匙；儿童减半，且不建议一岁以下婴幼儿食用。蜜汁是风味来源，不宜当作主要糖分摄入方式，搭配温水、酸奶或热饮更能体会其香气层次。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">蜜汁礼盒支持定制吗？<span class="chev">+</span></button>
+          <div class="faq-a"><p>蜜汁礼盒支持企业批量定制，可印制卡面文字与品牌标识，起订量为20盒，周期约7个工作日。个人订单可免费代写贺卡，具体可通过蜜汁官网联系表单说明需求。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>订阅蜜汁官网月报</h2>
+          <p>每月一封，内容包括蜜汁新批次到货时间、季节品鉴笔记与蜜汁用法小教程。不推销、不刷屏，随时可以退订。</p>
+        </div>
+        <div>
+          <form class="subscribe" id="subForm" novalidate>
+            <label for="subEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="subEmail" type="email" placeholder="输入你的邮箱地址" autocomplete="email" required>
+            <button type="submit">订阅蜜汁月报</button>
+          </form>
+          <div class="sub-msg" id="subMsg" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>蜜汁</h4>
+        <p>蜜汁品牌官方网站，专注看得懂的蜜汁。我们相信甜的来源越清楚，吃下去的每一天就越踏实。</p>
+        <p>蜜源基地：浙江杭州西湖区蜜源路18号<br>品牌咨询：0571-8820-6600</p>
+      </div>
+      <div>
+        <h4>蜜汁产品</h4>
+        <ul>
+          <li><a href="#products">花果蜜汁系列</a></li>
+          <li><a href="#products">山野蜜汁系列</a></li>
+          <li><a href="#products">蜜汁即溶调制饮</a></li>
+          <li><a href="#products">蜜汁四季礼盒</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解蜜汁</h4>
+        <ul>
+          <li><a href="#brand">蜜汁品牌理念</a></li>
+          <li><a href="#craft">蜜汁工艺溯源</a></li>
+          <li><a href="#news">蜜汁资讯动态</a></li>
+          <li><a href="#faq">蜜汁常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>蜜汁服务</h4>
+        <ul>
+          <li><a href="#contact">批次编号核验</a></li>
+          <li><a href="#contact">企业礼盒定制</a></li>
+          <li><a href="#contact">蜜汁合作洽谈</a></li>
+          <li><a href="#contact">售后与退换</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 蜜汁官网 MIZHI OFFICIAL. 保留所有权利。</span>
+      <span>蜜汁品牌 · 低温浓缩 · 批次溯源</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* ===== 移动端导航折叠 ===== */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ===== 产品标签筛选 ===== */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#productGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyTip.hidden = shown > 0;
+    });
+  });
+
+  /* ===== 点赞状态切换 ===== */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var count = parseInt(span.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? count + 1 : count - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已为这款蜜汁点赞' : '已取消点赞');
+    });
+  });
+
+  /* ===== FAQ 展开折叠 ===== */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ===== 订阅表单反馈 ===== */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址，方便接收蜜汁月报。';
+      subMsg.style.color = '#FFE1B8';
+      return;
+    }
+    subMsg.textContent = '订阅成功，蜜汁月报将在下月初发送至您的邮箱。';
+    subMsg.style.color = '#FFFFFF';
+    subForm.reset();
+    showToast('已加入蜜汁月报订阅名单');
+  });
+
+  /* ===== 回到顶部 ===== */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 560);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ===== Toast ===== */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+})();
+</script>
+</body>
+</html>
